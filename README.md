@@ -13,9 +13,13 @@ Software Engineering graduate with hands-on experience building **AI-powered, fu
 - **AI Frameworks & Platforms:** LangChain, LangGraph, MCP, ChromaDB, Ollama, Groq, Gemini
 - **Backend & APIs:** FastAPI, REST APIs, Pydantic
 - **Web & Mobile:** Next.js, React, Flutter
-- **Databases & Cloud:** Cloud Firestore, Firebase Authentication, MySQL, SQLite, Vector Databases, Neon
+- **Databases:** PostgreSQL, MySQL, SQLite, Cloud Firestore, Vector Databases
+- **Cloud & DevOps:** Neon, Docker, Azure, Render, Vercel
+- **Testing:** pytest, Playwright
 - **Automation:** n8n
-- **Tools:** Git
+- **Version Control:** Git, GitHub
+- **Development Environments:** VS Code, Android Studio
+- **AI Coding Assistants:** Cursor, GitHub Copilot, OpenAI Codex, Claude Code, Antigravity
 
 ---
 
