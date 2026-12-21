@@ -2,20 +2,20 @@
 
 ### Software Engineer | AI & LLM Applications | Backend & Full-Stack Development
 
-Software Engineering graduate with hands-on experience building **AI-powered, full-stack, web, and mobile applications**. My work spans **AI/LLM application development, backend APIs, agentic workflows, RAG pipelines, MCP tooling, AI automation, and Flutter mobile development**.
+Software Engineering graduate with hands-on experience building **AI-powered, full-stack, web, and mobile applications**. My work spans **AI/LLM application development, backend APIs, agentic workflows, RAG pipelines, MCP tooling, AI automation, and Flutter development**.
 
 ---
 
 ### 🛠️ Technical Stack
 
-* **Languages:** Python, Dart, SQL, JavaScript, TypeScript
-* **AI & LLM:** Agentic AI, LLM Applications, RAG, Prompt Engineering, Tool Calling, Structured Outputs, Embeddings, Context Engineering
-* **AI Frameworks & Platforms:** LangChain, LangGraph, MCP, ChromaDB, Ollama, Groq
-* **Backend & APIs:** FastAPI, REST APIs, Pydantic
-* **Web & Mobile:** Next.js, React, Flutter, Dart
-* **Databases & Cloud:** Cloud Firestore, Firebase Authentication, MySQL, SQLite, Vector Databases
-* **Automation:** n8n
-* **Tools:** Git
+- **Languages:** Python, Dart, SQL, JavaScript, TypeScript
+- **AI & LLM:** Agentic AI, LLM Applications, RAG, Prompt Engineering, Tool Calling, Structured Outputs, Embeddings, Context Engineering
+- **AI Frameworks & Platforms:** LangChain, LangGraph, MCP, ChromaDB, Ollama, Groq, Gemini
+- **Backend & APIs:** FastAPI, REST APIs, Pydantic
+- **Web & Mobile:** Next.js, React, Flutter
+- **Databases & Cloud:** Cloud Firestore, Firebase Authentication, MySQL, SQLite, Vector Databases, Neon
+- **Automation:** n8n
+- **Tools:** Git
 
 ---
 
@@ -31,16 +31,25 @@ Features an AI workflow for inquiry classification, lead qualification, requirem
 
 **Deployment:** Vercel (frontend) · Render (backend)
 
+#### 📚 [KnowFlow — Live App](https://know-flow-blue.vercel.app/) · [GitHub Repository](https://github.com/MSHAH-byte/KnowFlow)
 
-#### 🎓 [EduAI](https://github.com/MSHAH-byte/EduAi_FYP)
+**AI-Powered Document Intelligence & RAG Workspace**
+
+A full-stack document question-answering application built with **Next.js, FastAPI, LangChain, ChromaDB, Gemini embeddings, and Groq**.
+
+Supports document uploads, semantic retrieval, and AI-generated answers grounded in document content with citations.
+
+**Deployment:** Vercel (frontend) · Render (backend) · Neon (database)
+
+#### 🎓 [EduAI — GitHub Repository](https://github.com/MSHAH-byte/EduAi_FYP) · [Download Android APK v1.0.0](https://github.com/MSHAH-byte/EduAi_FYP/releases/download/v1.0.0/app-release.apk)
 
 **Intelligent Teaching Assistant — Final Year Project**
 
-A full-stack AI-powered academic assistant built with **Flutter, FastAPI, Firebase, and LLM APIs**.
+A Flutter and FastAPI-based academic assistant developed as a collaborative final-year project using **Flutter, FastAPI, Firebase, and Groq**.
 
-Provides AI-assisted academic notes, summaries, quizzes, slides, and interactive chat, with Firebase Authentication and Cloud Firestore for user and chat data persistence.
+Includes PDF summarization, interactive AI chat, Firebase Authentication, and Cloud Firestore for user and chat data persistence.
 
-#### 🔌 [Database MCP Server](https://github.com/MSHAH-byte/database-mcp-server)
+#### 🔌 [Database MCP Server — GitHub Repository](https://github.com/MSHAH-byte/database-mcp-server)
 
 **Model Context Protocol Database Server**
 
@@ -48,7 +57,7 @@ A Python-based MCP server exposing database capabilities to AI clients through s
 
 Includes SQL validation to restrict database operations to safe read-only queries.
 
-#### 🔎 [RAG from Scratch](https://github.com/MSHAH-byte/rag-from-scratch)
+#### 🔎 [RAG from Scratch — GitHub Repository](https://github.com/MSHAH-byte/rag-from-scratch)
 
 **Retrieval-Augmented Generation Pipeline**
 
@@ -64,15 +73,15 @@ I have developed **10+ Flutter applications** covering mobile app development, a
 
 Notable projects include:
 
-* [Authify](https://github.com/MSHAH-byte/Authify) — Firebase-based authentication application
-* [Coincap](https://github.com/MSHAH-byte/Coincap) — Cryptocurrency tracker using REST APIs
-* [Finstagram](https://github.com/MSHAH-byte/Finstagram) — Full-stack social media application
-* [Gamify](https://github.com/MSHAH-byte/Gamify) — Gaming discovery UI application
+- [Authify](https://github.com/MSHAH-byte/Authify) — Firebase-based authentication application
+- [Coincap](https://github.com/MSHAH-byte/Coincap) — Cryptocurrency tracker using REST APIs
+- [Finstagram](https://github.com/MSHAH-byte/Finstagram) — Full-stack social media application
+- [Gamify](https://github.com/MSHAH-byte/Gamify) — Gaming discovery UI application
 
 ---
 
 ### 📫 Get In Touch
 
-* **LinkedIn:** [linkedin.com/in/muhammadshah-se](https://www.linkedin.com/in/muhammadshah-se)
-* **Email:** [muhammadshah1182003@gmail.com](mailto:muhammadshah1182003@gmail.com)
-* **Location:** Peshawar, Pakistan
+- **LinkedIn:** [linkedin.com/in/muhammadshah-se](https://www.linkedin.com/in/muhammadshah-se)
+- **Email:** [muhammadshah1182003@gmail.com](mailto:muhammadshah1182003@gmail.com)
+- **Location:** Peshawar, Pakistan
