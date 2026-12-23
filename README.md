@@ -2,6 +2,8 @@
 
 ### Software Engineer | AI & LLM Applications | Backend & Full-Stack Development
 
+🌐 **[View My Portfolio](https://mshah-byte.github.io/muhammad-shah-portfolio/)**
+
 Software Engineering graduate with hands-on experience building **AI-powered, full-stack, web, and mobile applications**. My work spans **AI/LLM application development, backend APIs, agentic workflows, RAG pipelines, MCP tooling, AI automation, and Flutter development**.
 
 ---
